@@ -8,7 +8,7 @@ headers = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0",
     "Referer": "https://www.bilibili.com",
     #没Cookie会直接似
-    "Cookie": "buvid3=CEC59B68-4F49-ADC8-B7EF-429D24FE7A5F93148infoc; b_nut=1750233593; _uuid=8103F7FC3-F3E9-8A66-104510-B2510D396F4F894295infoc; header_theme_version=CLOSE; enable_web_push=DISABLE; enable_feed_channel=ENABLE; buvid4=243608D4-9DFD-8777-7DF4-F0DA940EC2F593884-025061815-GuKBBLtVymGkCTwEMSXWDg%3D%3D; DedeUserID=88069331; DedeUserID__ckMd5=f91c381b47e73bea; theme-tip-show=SHOWED; CURRENT_QUALITY=0; rpdid=|(u)YYkk~|YY0J'u~l~kk|k|~; theme-avatar-tip-show=SHOWED; fingerprint=b24f20b29e54c9006a811a7ce41c978c; buvid_fp_plain=undefined; buvid_fp=b24f20b29e54c9006a811a7ce41c978c; PVID=1; hit-dyn-v2=1; b_lsid=E2AA8472_199610B1D75; bsource=search_bing; bmg_af_switch=1; bmg_src_def_domain=i1.hdslb.com; bp_t_offset_88069331=1114250078635163648; bili_ticket=eyJhbGciOiJIUzI1NiIsImtpZCI6InMwMyIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NTg1MjkxNjcsImlhdCI6MTc1ODI2OTkwNywicGx0IjotMX0.o89_OsIDE9VjhbrxFyiKyIqljCIdvXEVGHMPGfG6zpg; bili_ticket_expires=1758529107; theme-switch-show=SHOWED; timeMachine=0; CURRENT_FNVAL=2000; SESSDATA=36640930%2C1773824081%2C387ab%2A91CjBuEZVI-7QWDSX_-xpvMrLxvO34MqSOIjXftMgYRnN1xmEfp-K5mtp07LCRTHS3PxkSVnpnNkREOFhUNXMxM2Z6a0dfS0VIUHpQanFjNzRHZVRmdlJpNndNMHBld0h2WGZ3TXJ6SlNPZmNUR2NJRGI3eFZabDl5bWdNY08tRUNCaVZOZG9KMzFRIIEC; bili_jct=033b4929649fa6268253a1b74e21faed; home_feed_column=4; browser_resolution=674-708; sid=hgxsn7ip"
+    "Cookie": ""
 }
 def get_pages(bvid):
     url = f"https://api.bilibili.com/x/web-interface/view?bvid={bvid}"
